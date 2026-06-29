@@ -1,10 +1,15 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./App.css";
+import App from "./App";
 
-createRoot(document.getElementById('root')).render(
+localStorage.setItem(
+  "access_token",
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiJ2YXJ1bi4yM2lzZUBjYW1icmlkZ2UuZWR1LmluIiwiZXhwIjoxNzgyNzE3ODQ1LCJpYXQiOjE3ODI3MTY5NDUsImlzcyI6IkFmZm9yZCBNZWRpY2FsIFRlY2hub2xvZ2llcyBQcml2YXRlIExpbWl0ZWQiLCJqdGkiOiIzYWI5YThmOS00YTZlLTRiNWYtOGZjZC0xNzE2MGM2ZjE4M2MiLCJsb2NhbGUiOiJlbi1JTiIsIm5hbWUiOiJ2YXJ1biBqIiwic3ViIjoiN2ExNGQzMjgtOTNiZi00NmRjLThkYTUtMDExMDYwZDdlYzZmIn0sImVtYWlsIjoidmFydW4uMjNpc2VAY2FtYnJpZGdlLmVkdS5pbiIsIm5hbWUiOiJ2YXJ1biBqIiwicm9sbE5vIjoiMWNkMjNpczE4NSIsImFjY2Vzc0NvZGUiOiJBcG5wVG0iLCJjbGllbnRJRCI6IjdhMTRkMzI4LTkzYmYtNDZkYy04ZGE1LTAxMTA2MGQ3ZWM2ZiIsImNsaWVudFNlY3JldCI6IkR6ZVBIUlhNa0dKaG5zS0QifQ.tOMEOn3g_oyBXbPXUQv-1x42RnaNVrr94SpRygwW_6A"
+);
+
+createRoot(document.getElementById("root")).render(
   <StrictMode>
     <App />
-  </StrictMode>,
-)
+  </StrictMode>
+);
